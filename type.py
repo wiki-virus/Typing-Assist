@@ -5,8 +5,7 @@ import pyperclip
 # Toggle this variable: True for file, False for clipboard
 use_file = False
 
-# Path to the text file
-file_path = r"---ENTER_PATH_HERE---"
+file_path = r"text.txt"
 
 def get_content():
     if use_file:
