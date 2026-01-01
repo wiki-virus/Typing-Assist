@@ -22,7 +22,6 @@ def get_content():
             print("Clipboard is empty.")
             return None
         return clipboard_content.splitlines()
-
 # Execution
 content = get_content()
 
